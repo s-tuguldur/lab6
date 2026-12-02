@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Монгол орны үзэсгэлэнт газруудын зургийн цомог">
+
+    <title>Монголын зургийн цомог</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo">MONGOLIA GALLERY</a>
+
+            <button
+                class="theme-button"
+                id="themeButton"
+                type="button"
+                aria-label="Dark mode асаах"
+                aria-pressed="false">
+                ☾ Dark mode
+            </button>
+        </div>
+
+        <div class="hero">
+            <p class="eyebrow">DISCOVER MONGOLIA</p>
+            <h1>Монгол орны үзэсгэлэнт байгаль</h1>
+            <p>
+                Монголын байгалийн гайхамшигт газруудыг
+                зургийн цомгоор сонирхоорой.
+            </p>
+
+            <a href="#gallery" class="hero-button">
+                Зургийн цомог үзэх
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Үндсэн навигаци">
+        <a href="#home">Нүүр</a>
+        <a href="#gallery">Зургийн цомог</a>
+        <a href="#video">Видео</a>
+        <a href="#about">Бидний тухай</a>
+    </nav>
+
+    <!-- Main content -->
+    <main id="home">
+
+        <!-- Gallery -->
+        <section class="gallery-section" id="gallery">
+
+            <div class="section-heading">
+                <p class="eyebrow">PHOTO COLLECTION</p>
+                <h2>Байгалийн гайхамшиг</h2>
+                <p>
+                    Зураг дээр дарж дэлгэрэнгүй мэдээлэл үзнэ үү.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <!-- Card 1 -->
+                <article class="gallery-card" style="--i: 0">
+
+                    <div class="flip-card">
+
+                        <div class="flip-card-inner">
+
+                            <div class="card-front">
+                                <img
+                                    src="img/photo1.jpg"
+                                    alt="Монголын хээр тал"
+                                    class="gallery-image">
+
+                                <div class="card-content">
+                                    <span class="card-number">01</span>
+                                    <h3>Монголын хээр тал</h3>
+                                    <p>Өргөн уудам тал нутаг</p>
+                                </div>
+                            </div>
+
+                            <div class="card-back">
+                                <h3>Монголын хээр тал</h3>
+                                <p>
+                                    Монголын тал нутаг нь өргөн уудам
+                                    бэлчээр, нүүдлийн соёлын өлгий юм.
+                                </p>
+
+                                <button
+                                    class="flip-button"
+                                    type="button"
+                                    aria-pressed="false">
+                                    Буцах
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button
+                        class="flip-button flip-trigger"
+                        type="button"
+                        aria-pressed="false">
+                        Дэлгэрэнгүй ↻
+                    </button>
+
+                </article>
+
+                <!-- Card 2 -->
+                <article class="gallery-card" style="--i: 1">
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+
+                            <div class="card-front">
+                                <img
+                                    src="img/photo2.jpg"
+                                    alt="Говийн элсэн манхан"
+                                    class="gallery-image">
+
+                                <div class="card-content">
+                                    <span class="card-number">02</span>
+                                    <h3>Говь</h3>
+                                    <p>Элсэн манхан, уудам цөл</p>
+                                </div>
+                            </div>
+
+                            <div class="card-back">
+                                <h3>Говь</h3>
+                                <p>
+                                    Говь нь элс, хад асга, баянбүрд
+                                    бүхий өвөрмөц экосистемтэй.
+                                </p>
+
+                                <button
+                                    class="flip-button"
+                                    type="button"
+                                    aria-pressed="false">
+                                    Буцах
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button
+                        class="flip-button flip-trigger"
+                        type="button"
+                        aria-pressed="false">
+                        Дэлгэрэнгүй ↻
+                    </button>
+
+                </article>
+
+                <!-- Card 3 -->
+                <article class="gallery-card" style="--i: 2">
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+
+                            <div class="card-front">
+                                <img
+                                    src="img/photo3.jpg"
+                                    alt="Хөвсгөл нуур"
+                                    class="gallery-image">
+
+                                <div class="card-content">
+                                    <span class="card-number">03</span>
+                                    <h3>Хөвсгөл нуур</h3>
+                                    <p>Цэнгэг усны гайхамшиг</p>
+                                </div>
+                            </div>
+
+                            <div class="card-back">
+                                <h3>Хөвсгөл нуур</h3>
+                                <p>
+                                    Хөвсгөл нуур нь Монголын хамгийн
+                                    том цэнгэг уст нууруудын нэг юм.
+                                </p>
+
+                                <button
+                                    class="flip-button"
+                                    type="button"
+                                    aria-pressed="false">
+                                    Буцах
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button
+                        class="flip-button flip-trigger"
+                        type="button"
+                        aria-pressed="false">
+                        Дэлгэрэнгүй ↻
+                    </button>
+
+                </article>
+
+                <!-- Card 4 -->
+                <article class="gallery-card" style="--i: 3">
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+
+                            <div class="card-front">
+                                <img
+                                    src="img/photo4.jpg"
+                                    alt="Алтайн өндөр уулс"
+                                    class="gallery-image">
+
+                                <div class="card-content">
+                                    <span class="card-number">04</span>
+                                    <h3>Алтайн уулс</h3>
+                                    <p>Цаст өндөр оргилууд</p>
+                                </div>
+                            </div>
+
+                            <div class="card-back">
+                                <h3>Алтайн уулс</h3>
+                                <p>
+                                    Монгол Алтайн нуруунд өндөр уулс,
+                                    мөсөн гол, цаст оргилууд бий.
+                                </p>
+
+                                <button
+                                    class="flip-button"
+                                    type="button"
+                                    aria-pressed="false">
+                                    Буцах
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button
+                        class="flip-button flip-trigger"
+                        type="button"
+                        aria-pressed="false">
+                        Дэлгэрэнгүй ↻
+                    </button>
+
+                </article>
+
+                <!-- Card 5 -->
+                <article class="gallery-card" style="--i: 4">
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+
+                            <div class="card-front">
+                                <img
+                                    src="img/photo5.jpg"
+                                    alt="Тэрэлжийн байгалийн тогтоц"
+                                    class="gallery-image">
+
+                                <div class="card-content">
+                                    <span class="card-number">05</span>
+                                    <h3>Тэрэлж</h3>
+                                    <p>Байгалийн өвөрмөц тогтоц</p>
+                                </div>
+                            </div>
+
+                            <div class="card-back">
+                                <h3>Тэрэлж</h3>
+                                <p>
+                                    Тэрэлж нь хад асга, ой мод,
+                                    гол мөрөн бүхий аялал жуулчлалын
+                                    алдартай бүс юм.
+                                </p>
+
+                                <button
+                                    class="flip-button"
+                                    type="button"
+                                    aria-pressed="false">
+                                    Буцах
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button
+                        class="flip-button flip-trigger"
+                        type="button"
+                        aria-pressed="false">
+                        Дэлгэрэнгүй ↻
+                    </button>
+
+                </article>
+
+                <!-- Card 6 -->
+                <article class="gallery-card" style="--i: 5">
+
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+
+                            <div class="card-front">
+                                <img
+                                    src="img/photo6.jpg"
+                                    alt="Монголын нар жаргах үе"
+                                    class="gallery-image">
+
+                                <div class="card-content">
+                                    <span class="card-number">06</span>
+                                    <h3>Нар жаргах үе</h3>
+                                    <p>Монголын байгалийн өнгө</p>
+                                </div>
+                            </div>
+
+                            <div class="card-back">
+                                <h3>Нар жаргах үе</h3>
+                                <p>
+                                    Монголын өргөн уудам нутагт
+                                    нар жаргах үеийн өнгө төрх
+                                    онцгой үзэсгэлэнтэй.
+                                </p>
+
+                                <button
+                                    class="flip-button"
+                                    type="button"
+                                    aria-pressed="false">
+                                    Буцах
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button
+                        class="flip-button flip-trigger"
+                        type="button"
+                        aria-pressed="false">
+                        Дэлгэрэнгүй ↻
+                    </button>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Video -->
+        <section class="media-section" id="video">
+
+            <div class="section-heading">
+                <p class="eyebrow">MULTIMEDIA</p>
+                <h2>Монголын байгаль видео</h2>
+                <p>Монгол орны байгалийн дүр төрхийг видеогоор үзнэ үү.</p>
+            </div>
+
+            <video
+                class="gallery-video"
+                controls
+                preload="metadata"
+                poster="img/photo1.jpg">
+
+                <source src="video/clip.webm" type="video/webm">
+                <source src="video/clip.mp4" type="video/mp4">
+
+                <track
+                    src="video/clip.mn.vtt"
+                    kind="captions"
+                    srclang="mn"
+                    label="Монгол хадмал"
+                    default>
+
+                Таны браузер видео тоглуулах боломжгүй байна.
+            </video>
+
+        </section>
+
+        <!-- Iframe -->
+        <section class="media-section">
+
+            <div class="section-heading">
+                <h2>Байгалийн тухай нэмэлт видео</h2>
+            </div>
+
+            <div class="iframe-container">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                    title="Монголын байгалийн тухай видео"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; encrypted-media; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="media-note">
+                YouTube видеоны ID-г өөрийн сонгосон видеоны ID-аар солино.
+            </p>
+
+        </section>
+
+        <!-- Inline SVG -->
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+                <h2>Бидний тухай</h2>
+                <p>
+                    Монгол орны байгаль, аялал жуулчлалын
+                    үзэсгэлэнт газруудыг танилцуулна.
+                </p>
+            </div>
+
+            <svg
+                class="nature-icon"
+                viewBox="0 0 200 100"
+                role="img"
+                aria-labelledby="svg-title">
+
+                <title id="svg-title">Уул, нарны дүрслэл</title>
+
+                <circle cx="150" cy="25" r="18" fill="#E8A838"/>
+
+                <path
+                    d="M0 100 L55 20 L100 100 Z"
+                    fill="#719B76"/>
+
+                <path
+                    d="M65 100 L130 10 L200 100 Z"
+                    fill="#3F7055"/>
+
+                <path
+                    d="M55 20 L45 40 L65 40 Z"
+                    fill="#FFFFFF"/>
+
+            </svg>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Mongolia Gallery</p>
+        <p>Байгалиа хайрлан хамгаалцгаая.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
